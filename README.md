@@ -19,8 +19,8 @@ The following documents are taken from [Computational Mathematics with SageMath]
 - [Sage Tutorial 5](https://nbviewer.org/url/ensual.github.io/Sage%20Tutorial%205.ipynb)  
 
 ## Computational Mathematics
-- [100 Problems for Python](https://nbviewer.org/url/ensual.github.io/100-Problems-for-Python.ipynb)
-- [100 Problems for SageMath](https://nbviewer.org/url/ensual.github.io/100-Problems-for-Sage.ipynb)
+- [100 Problems for Python 3](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Python.md)
+- [100 Problems for Lean 4](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Lean.md)
 
 ## Useful Tools
 - [WolframAlpha](https://www.wolframalpha.com)
