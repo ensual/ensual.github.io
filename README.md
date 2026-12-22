@@ -4,8 +4,8 @@ Inha University,
 Incheon, South Korea.
 
 ## Computational Mathematics, March 2027
-- [100 Problems for Python 3](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/ensual/ensual.github.io/master&homepage=100-Problems-for-Python.md#/)
-- [100 Problems for Lean 4](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/ensual/ensual.github.io/master&homepage=100-Problems-for-Lean.md#/)
+- [100 Problems for Python 3](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Python.md)
+- [100 Problems for Lean 4](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Lean.md)
 
 ## 2026 Gifted Education R&E Workshop (Oct 23, 2026)
 Network Data Analysis & Visualization — hands-on materials for the teacher training session at Daejeon Convention Center.
