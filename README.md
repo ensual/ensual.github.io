@@ -3,6 +3,10 @@ Department of Mathematics,
 Inha University,
 Incheon, South Korea.
 
+## Computational Mathematics, March 2027
+- [100 Problems for Python 3](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Python.md)
+- [100 Problems for Lean 4](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Lean.md)
+
 ## 2026 Gifted Education R&E Workshop (Oct 23, 2026)
 Network Data Analysis & Visualization — hands-on materials for the teacher training session at Daejeon Convention Center.
 
@@ -17,10 +21,6 @@ The following documents are taken from [Computational Mathematics with SageMath]
 - [Sage Tutorial 3](https://nbviewer.org/url/ensual.github.io/Sage%20Tutorial%203.ipynb)  
 - [Sage Tutorial 4](https://nbviewer.org/url/ensual.github.io/Sage%20Tutorial%204.ipynb)  
 - [Sage Tutorial 5](https://nbviewer.org/url/ensual.github.io/Sage%20Tutorial%205.ipynb)  
-
-## Computational Mathematics
-- [100 Problems for Python 3](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Python.md)
-- [100 Problems for Lean 4](https://github.com/ensual/ensual.github.io/blob/master/100-Problems-for-Lean.md)
 
 ## Useful Tools
 - [WolframAlpha](https://www.wolframalpha.com)
